@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From Trial Balance to MIS in Minutes | 7AM & Realtime CFO™ Blog</title>
+<meta name="description" content="Turning a raw Tally or ERP trial balance into a clean management summary is the single most repeated task behind twenty-two years of Excel work. Here's the model behind it.">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+
+
+
+<link rel="canonical" href="https://7amandrealtimecfo.com/blog-excel-mis-model.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="7AM & Realtime CFO™">
+<meta property="og:title" content="From Trial Balance to MIS in Minutes | 7AM & Realtime CFO™ Blog">
+<meta property="og:description" content="Turning a raw Tally or ERP trial balance into a clean management summary is the single most repeated task behind twenty-two years of Excel work. Here's the model behind it.">
+<meta property="og:url" content="https://7amandrealtimecfo.com/blog-excel-mis-model.html">
+<meta property="og:image" content="https://7amandrealtimecfo.com/assets/img/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="From Trial Balance to MIS in Minutes | 7AM & Realtime CFO™ Blog">
+<meta name="twitter:description" content="Turning a raw Tally or ERP trial balance into a clean management summary is the single most repeated task behind twenty-two years of Excel work. Here's the model behind it.">
+<meta name="twitter:image" content="https://7amandrealtimecfo.com/assets/img/og-share.jpg">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand"><img src="assets/img/logo-nav.png" alt="7AM & Realtime CFO™"></a>
+    <nav>
+      <ul class="nav-links">
+        <li class="mobile-only-link"><a href="diagnostic.html" style="color:var(--gold);">Free Diagnostic →</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="excel.html">Excel Resources</a></li>
+        <li><a href="power-bi.html">Power BI</a></li>
+        <li><a href="python-sql.html">Python &amp; SQL</a></li>
+        <li><a href="automation.html">Automation</a></li>
+        <li><a href="mission.html">Mission &amp; Scope</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="templates.html">Templates</a></li>
+        <li><a href="case-studies.html">Case Studies</a></li>
+        <li><a href="blog.html" style="color:var(--gold);">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="diagnostic.html" class="btn btn-primary" style="padding:11px 20px; font-size:.85rem;">Free Diagnostic</a>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="section" style="padding-top:150px; padding-bottom:0;">
+  <div class="container" style="max-width:760px;">
+    <a href="blog.html" style="color:var(--red-700); font-weight:700; font-size:.85rem;">← Back to Blog</a>
+    <div style="margin-top:18px;">
+      <span class="eyebrow">Methodology</span>
+      <h1 style="font-size:clamp(1.8rem,4vw,2.6rem);">From Trial Balance to MIS in Minutes</h1>
+      <div style="color:var(--ink-soft); font-size:.85rem; margin-top:10px;">Suraj Kumar Lohani &middot; 4 min read</div>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:36px;">
+  <div class="container" style="max-width:760px;">
+    <div class="reveal blog-post-body">
+
+<p>If there's one task that sits underneath almost every engagement in this practice, it's this one: a raw trial balance comes out of Tally or an ERP, and somebody needs a clean management summary from it — today, not after three days of manual formatting.</p>
+<p>It sounds simple. It rarely is. A raw export is built for the accounting system, not for a founder trying to understand their business in two minutes. Account codes instead of category names. Sub-ledgers that need to be grouped. Numbers that need context — this month against last month, this year against budget — none of which exists in the export itself.</p>
+<h2>The model, not the magic</h2>
+<p>There's no trick here, which is the point. The model that turns a trial balance into an MIS is built once, correctly, and then reused every cycle without being rebuilt from scratch. A mapping table connects raw account codes to management categories. A set of formulas — not hardcoded values — pulls, groups and compares automatically the moment new data lands. The structure does the same job every month, so the only thing that changes is the numbers, never the logic.</p>
+<p>This is the same discipline that shows up everywhere else on this site, just at its most basic layer: build the structure once, verify it once, and let it run without re-deciding the logic every time. A Power BI dashboard is this same idea with more people watching it live. A Python script is this same idea at a scale no spreadsheet can hold. It all starts here.</p>
+<h2>Where it breaks</h2>
+<p>Almost every broken MIS process breaks for the same reason: someone edited a formula by hand mid-cycle to "just fix this one number," and that fix never made it back into the template. Six months later, three versions of the same model exist, and nobody fully trusts any of them. The fix isn't more discipline from the person doing the work — it's a model built so that fixing something means fixing the template once, not the output every time.</p>
+<blockquote>An MIS model isn't valuable because it's clever. It's valuable because it produces the same right answer in the same amount of time, every single cycle, without anyone re-earning that trust from scratch.</blockquote>
+<p>Claude for Excel now speeds up the mechanical part of this — tracing a broken formula, rebuilding a mapping table, catching a #REF! before it reaches a report — but the underlying model still has to be built with the same discipline it always needed. The tool changed. The requirement that the structure be right before anyone trusts the number didn't.</p>
+
+    </div>
+    <div style="margin-top:50px; padding:30px; background:var(--cream); border-radius:var(--radius); text-align:center;">
+      <p style="font-weight:700; color:var(--red-900); margin-bottom:16px;">Is your own MIS taking longer than it should every month?</p>
+      <a href="diagnostic.html" class="btn btn-primary">Start the Free Diagnostic →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUICK CONTACT (SITEWIDE) ================= -->
+<section class="quick-contact">
+  <div class="container">
+    <div class="qc-head">
+      <h3>Have a quick question?</h3>
+      <p>Leave your details — we reply within one business day.</p>
+    </div>
+    <form class="quick-contact-form">
+      <input type="text" name="qcName" placeholder="Your name" required>
+      <input type="email" name="qcEmail" placeholder="you@company.com" required>
+      <input type="tel" name="qcPhone" placeholder="Phone with country code" required>
+      <button type="submit" class="btn btn-primary">Send →</button>
+    </form>
+    <p class="quick-contact-note">No spam. Prefer WhatsApp? DM "DEMO" to +91-7011283542.</p>
+    <div class="demo-cta-row">
+      <button type="button" class="btn btn-primary" onclick="openBookingModal('Book a Demo')">Book a Demo &rarr;</button>
+      <button type="button" class="btn btn-ghost" onclick="openBookingModal('Free Consultation')">Free Consultation &rarr;</button>
+    </div>
+    <p class="quick-contact-note" style="margin-top:14px;">Know a founder who needs this? Send them a <strong style="color:var(--gold-light);">Fin-vite</strong> &mdash; that's how most conversations here start.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="assets/img/logo-nav.png" alt="7AM & Realtime CFO™"></a>
+        <p>Your CFO in your pocket. One Page. Anytime. Anywhere. Daily Financial Clarity and Visibility from Scattered Data.</p>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="excel.html">Excel Resources</a></li>
+          <li><a href="power-bi.html">Power BI</a></li>
+          <li><a href="python-sql.html">Python &amp; SQL</a></li>
+          <li><a href="automation.html">Automation</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="tools.html">Tools</a></li>
+        <li><a href="templates.html">Templates</a></li>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="https://wa.me/917011283542" target="_blank">WhatsApp</a></li>
+          <li><a href="https://linkedin.com/in/surajkumarlohani" target="_blank">LinkedIn — Suraj</a></li>
+          <li><a href="https://www.linkedin.com/in/shikhakutariyar" target="_blank">LinkedIn — Shikha</a></li>
+          <li><a href="https://www.youtube.com/@surajkumarlohani" target="_blank">YouTube</a></li>
+          <li><a href="mailto:surajkumarlohani@gmail.com">Email</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Get Started</h5>
+        <ul>
+          <li><a href="diagnostic.html">Free Diagnostic</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 7AM &amp; Realtime CFO™. All rights reserved.</span>
+      <span>Ghaziabad, Delhi NCR, India</span>
+    </div>
+    <div class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a>&middot;<a href="terms.html">Terms &amp; Conditions</a>&middot;<a href="faq.html">FAQ</a></div>
+    <div class="footer-mantra">ॐ नमो श्री भगवती जगदम्बिके दुर्गायै नमः</div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
