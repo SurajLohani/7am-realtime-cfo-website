@@ -15,3 +15,4 @@ Notes: Razorpay links and prices removed. The chapter lock label now reads "Free
 Certificate and quizzes wording was not changed.
 
 Companion books (8 Dec 2026): PDFs in assets/books/ (FA01-FA04), covers in assets/img/books/course-fa0N.jpg, shown in books.html#course-books and linked from courses.html and course-fa01..03.html. FA04 Drive folder (https://drive.google.com/drive/folders/1zpecJiAGA-PHGpylh_HntMXHfQsg3fjR) is still PRIVATE; share it as view-only before linking it.
+Books with Excel (8 Dec 2026): Know_Your_Real_Cost.pdf, The_Red_Flag_Files.pdf and their two workbooks in assets/books/, shown in books.html#excel-books.
