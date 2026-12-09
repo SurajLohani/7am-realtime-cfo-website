@@ -829,3 +829,11 @@ body.booking-modal-lock{overflow:hidden;}
   .nav-mega .nav-dropdown-menu a{color:rgba(255,255,255,.78); padding:5px 0;}
   .nav-mega .dd-head{color:var(--gold); border-bottom:0; padding:6px 0 2px; margin:0;}
 }
+
+/* Phone menu: Services list stays closed until tapped */
+@media (max-width:960px){
+  .nav-mega > .nav-dropdown-menu{display:none !important;}
+  .nav-mega.sub-open > .nav-dropdown-menu{display:block !important;}
+  .nav-mega > a::after{content:" \25BE";}
+  .nav-mega.sub-open > a::after{content:" \25B4";}
+}

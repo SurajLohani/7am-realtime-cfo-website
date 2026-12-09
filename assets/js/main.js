@@ -465,7 +465,15 @@ document.addEventListener('DOMContentLoaded', function () {
       links.classList.toggle('open');
     });
     links.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () { links.classList.remove('open'); });
+      a.addEventListener('click', function (e) {
+        var li = a.parentElement;
+        if (li && li.classList.contains('nav-mega') && window.innerWidth <= 960) {
+          e.preventDefault();               // phone: tap Services to open/close its list
+          li.classList.toggle('sub-open');
+          return;
+        }
+        links.classList.remove('open');
+      });
     });
   }
 
