@@ -97,6 +97,7 @@ h3{font-size:1.25rem;}
     transform:translateY(-130%); transition:transform .3s ease; border-bottom:1px solid rgba(240,166,58,.2);
   }
   .nav-links.open{transform:translateY(0);}
+  .nav-links{max-height:calc(100vh - 76px); max-height:calc(100dvh - 76px); overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; padding-bottom:40px;}
   .nav-toggle{display:block;}
   .nav-cta .btn-ghost{display:none;}
 }
